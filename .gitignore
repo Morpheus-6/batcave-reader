@@ -1,0 +1,11 @@
+# Installed packages and build output (npm install, npm run dist)
+node_modules/
+dist/
+
+# Logs, local settings and secrets
+*.log
+.env*
+.claude/
+
+# Old versions kept on this PC only
+backup/

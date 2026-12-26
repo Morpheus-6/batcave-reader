@@ -1,0 +1,52 @@
+{
+  "name": "the-dreaming",
+  "version": "1.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "test:start": "node test/start.e2e.mjs",
+    "icon": "electron tools/build-icon.js",
+    "shortcut": "node tools/create-shortcut.js",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "description": "The Dreaming, a comic reader",
+  "build": {
+    "appId": "local.the-dreaming",
+    "productName": "The Dreaming",
+    "files": [
+      "main.js",
+      "preload.js",
+      "site.js",
+      "data-folder.js",
+      "downloads.js",
+      "spelling.js",
+      "reader.js",
+      "assets/icon.ico"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "The-Dreaming-Setup-${version}.${ext}",
+      "guid": "ef02d5aa-7281-559d-a70f-061a87f8e23b"
+    }
+  }
+}

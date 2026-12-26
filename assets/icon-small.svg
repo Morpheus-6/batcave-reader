@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="tile" cx=".5" cy=".3" r=".85"><stop offset="0" stop-color="#0f2347"/><stop offset="1" stop-color="#010307"/></radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc0ff"/><stop offset="1" stop-color="#1f6feb"/></linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3e5ff"/></linearGradient>
+    <clipPath id="pages"><path d="M123 214C101 200 73 196 42 199V139C73 136 101 141 123 156ZM133 214C155 200 183 196 214 199V139C183 136 155 141 133 156Z"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#tile)"/>
+  <path d="M123.9 18.0A60 60 0 1 0 177.7 100.4A49.2 49.2 0 1 1 123.9 18.0Z" fill="url(#moon)"/>
+  
+  <g transform="translate(128 176) scale(1.16) translate(-128 -172)">
+    <path d="M123 214C101 200 73 196 42 199V139C73 136 101 141 123 156ZM133 214C155 200 183 196 214 199V139C183 136 155 141 133 156Z" fill="url(#page)" stroke="url(#page)" stroke-width="6" stroke-linejoin="round"/>
+    
+  </g>
+</svg>
